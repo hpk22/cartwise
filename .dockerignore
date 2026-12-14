@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!*.mjs
+!public/
+!public/**
+*.test.mjs
+start-tunnel.mjs

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#173d32"><meta name="description" content="Understand your Blinkit cart and discover better grocery choices available near you.">
+ <title>Cartwise — A little better, every basket.</title>
+ <link rel="stylesheet" href="/styles.css"><script type="module" src="/app.js"></script>
+</head>
+<body>
+ <a class="skip" href="#main">Skip to your cart</a>
+ <header class="topbar"><a class="brand" href="/" aria-label="Cartwise home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 11h20l-3 12H7L4 11Zm5 0 5-7 5 7M11 15v4m6-4v4"/></svg>cartwise<span>.</span></a><div class="top-actions"><span class="pilot">Early access</span><button id="disconnect" class="text-button" hidden>Disconnect</button></div></header>
+ <main id="main" class="shell">
+  <section id="intro" class="intro">
+   <div><p class="eyebrow">SMALL CHANGES. BETTER GROCERIES.</p><h1>A little better,<br>every <em>basket.</em></h1><p class="lead">Know what’s in your groceries. Find a few better choices, without starting your shop from scratch.</p><ol class="steps"><li><b>01</b> Paste your cart</li><li><b>02</b> See the label facts</li><li><b>03</b> Pick a better option</li></ol></div>
+   <section class="paste-card" aria-labelledby="paste-title"><span class="mini-label">START WITH YOUR SHOP</span><h2 id="paste-title">Let’s look at your cart.</h2><form id="cart-form"><label for="cart-input">Blinkit cart link</label><textarea id="cart-input" name="input" rows="3" required maxlength="6000" placeholder="Paste your Blinkit cart link or shared message" spellcheck="false"></textarea><p class="hint">In Blinkit, share your cart and copy the link.</p><button class="primary" type="submit">Review my cart <span aria-hidden="true">↗</span></button></form><p class="small-print">Connect Blinkit next to check exact packs and availability at your saved delivery address.</p></section>
+  </section>
+  <div id="notice" role="alert" class="notice" hidden></div>
+  <section id="workspace" hidden aria-labelledby="step-title"></section>
+  <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+  <footer class="footer"><span>Better choices, at your pace.</span><p>Scores compare grocery labels; they are not medical ratings. Prices and availability can change.</p></footer>
+ </main>
+ <div id="added-bar" class="added-bar" hidden></div>
+</body>
+</html>
